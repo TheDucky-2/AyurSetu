@@ -1,7 +1,0 @@
-{
-  "/_not-found/page": "app/_not-found/page.js",
-  "/centres/[centreId]/page": "app/centres/[centreId]/page.js",
-  "/page": "app/page.js",
-  "/partner-registration/page": "app/partner-registration/page.js",
-  "/centres/page": "app/centres/page.js"
-}

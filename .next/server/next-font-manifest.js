@@ -1,1 +1,0 @@
-self.__NEXT_FONT_MANIFEST='{"pages":{},"app":{"/home/kshitij/Desktop/AyurSetu/ayursetu/src/app/layout":["static/media/eaead17c7dbfcd5d-s.p.woff2","static/media/de42cfb9a3b980ae-s.p.woff2","static/media/586e57b3d60ee73a-s.p.woff2"]},"appUsingSizeAdjust":true,"pagesUsingSizeAdjust":false}';
