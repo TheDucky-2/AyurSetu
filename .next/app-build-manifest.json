@@ -1,0 +1,58 @@
+{
+  "pages": {
+    "/_not-found/page": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/chunks/app/_not-found/page-d12089fcf15cfa62.js"
+    ],
+    "/layout": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/css/4e80eeef1678bda0.css",
+      "static/chunks/app/layout-56c4fde02b1c2c1c.js"
+    ],
+    "/centres/[centreId]/page": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/app/centres/[centreId]/page-6f106cecc69a6b1b.js"
+    ],
+    "/page": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/374-23adf1be3bff1c42.js",
+      "static/chunks/app/page-06bf95a02430b41f.js"
+    ],
+    "/partner-registration/page": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/css/4ccb60c350d34960.css",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/app/partner-registration/page-06968b5f3b806050.js"
+    ],
+    "/centres/page": [
+      "static/chunks/webpack-fdee71a4af8918ac.js",
+      "static/chunks/4bd1b696-c023c6e3521b1417.js",
+      "static/chunks/255-73938ce8a8eac1ad.js",
+      "static/chunks/main-app-a249ef9f8f0454a1.js",
+      "static/css/a0b9232f8acb0f08.css",
+      "static/chunks/619-ba102abea3e3d0e4.js",
+      "static/chunks/239-951358408401b03b.js",
+      "static/chunks/374-23adf1be3bff1c42.js",
+      "static/chunks/app/centres/page-fe98cedc774df7fb.js"
+    ]
+  }
+}

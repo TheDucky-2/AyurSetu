@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/centres/layout,_N_T_/centres/page,_N_T_/centres"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/900f5466cbb1f3e4ed75ab43436b46486cdc0b3982b7e6b4e141198b0e7369a5/$/centres",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/centres/page"
+    },
+    "isFallback": false
+  }
+}
