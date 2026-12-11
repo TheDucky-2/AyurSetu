@@ -38,7 +38,7 @@ export function CentreCard({ centre, setSelectedCentre }: CentreCardProps) {
         <div className="service-list">{centre.services.map((service) => <span key={service}>{service}</span>)}</div>
         <div className="centre-card-bottom">
           <div className="price-info">{centre.priceFrom ? <><small>INDICATIVE PRICING FROM</small><strong>₹{centre.priceFrom.toLocaleString("en-IN")}<small> / session</small></strong></> : <strong>Contact for pricing</strong>}</div>
-          <a href={`mailto:hello@ayursetu.in?subject=${encodeURIComponent("Enquiry about " + centre.name)}`} className="details-link">Enquire <ArrowUpRight size={15} /></a>
+
         </div>
       </div>
     </Card>

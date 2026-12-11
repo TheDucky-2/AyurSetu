@@ -326,9 +326,27 @@ h1 em, h2 em { color: #8A9A7E; font-weight: 400; }
 .centre-info { padding: 14px; }
 .centre-location { display: flex; gap: 5px; align-items: center; color: var(--muted-foreground); font-size: 9px; }
 .centre-info h3 { font-family: var(--font-playfair), Georgia, serif; font-size: 20px; font-weight: 500; color: var(--deep); margin: 7px 0 10px; }
-.service-list { display: flex; flex-wrap: wrap; gap: 5px; }
+.service-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  line-height: 1.5;
+  height: 4em;
+  overflow: hidden;
+  align-content: flex-start;
+}
 .service-list span { background: #F2F4EE; color: #637568; padding: 5px 7px; font-size: 8px; border-radius: 3px; }
-.centre-card-bottom { display: flex; justify-content: space-between; align-items: end; gap: 10px; border-top: 1px solid #EDF0E9; margin-top: 13px; padding-top: 11px; }
+.centre-card-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 10px;
+  border-top: 1px solid #EDF0E9;
+  margin-top: auto;
+  padding-top: 11px;
+  height: 4em;
+  box-sizing: border-box;
+}
 .price-info { display: flex; flex-direction: column; gap: 4px; }
 .price-info > small { font-size: 7px; color: var(--muted-foreground); letter-spacing: .1em; }
 .price-info strong { font-size: 13px; color: var(--deep); }

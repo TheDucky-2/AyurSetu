@@ -60,7 +60,7 @@ export function CentreDetails({
             <div className="flex flex-wrap gap-2 mb-3">
               {centre.verified && (
                 <span className="inline-flex items-center gap-1 rounded-full bg-green-100 px-3 py-1 text-xs font-medium text-green-800">
-                  <BadgeCheck size={14} />
+                  <BadgeCheck size={14} />z
                   Verified Partner
                 </span>
               )}
