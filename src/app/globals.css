@@ -332,7 +332,7 @@ h1 em, h2 em { color: #8A9A7E; font-weight: 400; }
   gap: 5px;
   line-height: 1.5;
   height: 4em;
-  overflow: hidden;
+  overflow: hidden;      
   align-content: flex-start;
 }
 .service-list span { background: #F2F4EE; color: #637568; padding: 5px 7px; font-size: 8px; border-radius: 3px; }
@@ -376,6 +376,186 @@ h1 em, h2 em { color: #8A9A7E; font-weight: 400; }
 .nav-item { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #8A958A; font-size: 9px; }
 .nav-item.active { color: var(--forest); font-weight: 700; }
 .nav-item.active:before { content: ""; position: absolute; top: 0; width: 24px; height: 2px; background: var(--gold); border-radius: 0 0 3px 3px; }
+
+.mobile-menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: flex-end;
+  background: rgb(15 30 23 / 48%);
+  animation: mobile-menu-fade 0.2s ease;
+}
+
+.mobile-menu-drawer {
+  width: min(92%,500px);
+  height: 100%;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  background: var(--ivory);
+  box-shadow: -12px 0 40px rgb(0 0 0 / 12%);
+  animation: mobile-menu-slide 0.28s ease;
+}
+
+.mobile-menu-header {
+  min-height: 120px;
+  padding: 0 24px;
+  display: flex;   
+  justify-content: space-between;
+  flex-direction: column;
+  gap: var(--spacing-fluid-4);
+  justify-content: center;
+}
+
+
+
+.mobile-menu-close {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgb(255 255 255 / 22%);
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.mobile-menu-tagline {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-fluid-2);
+  padding: 12px 24px;
+  background: var(--forest);
+  color: #d9e2d9;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.3px;
+}
+
+.mobile-menu-content {
+  flex: 1;
+  padding: 25px 22px 20px;
+}
+
+.mobile-menu-section {
+  margin-bottom: 25px;
+}
+
+.mobile-menu-label {
+  margin: 0 0 10px;
+  color: var(--muted-foreground);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.mobile-menu-links {
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu-link {
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.mobile-menu-link:hover {
+  color: var(--muted-foreground);
+}
+
+.mobile-menu-link-icon {
+  width: 25px;
+  display: flex;
+  align-items: center;
+  color: var(--forest);
+}
+
+.mobile-menu-chevron {
+  margin-left: auto;
+  color: #a0aaa2;
+}
+
+.mobile-menu-partner {
+  min-height: 76px;
+  margin-top: 8px;
+  padding: 15px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 9px;
+  background: var(--forest);
+  color: white;
+  text-decoration: none;
+}
+
+.mobile-menu-partner span {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.mobile-menu-partner small {
+  color: #d6c18e;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+}
+
+.mobile-menu-partner strong {
+  font-family: var(--font-playfair);
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.mobile-menu-footer {
+  padding: 20px 24px 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  border-top: 1px solid var(--line);
+  color: var(--forest);
+}
+
+.mobile-menu-footer p {
+  margin: 0;
+  font-family: var(--font-playfair);
+  font-size: 15px;
+}
+
+.mobile-menu-footer small {
+  color: var(--muted-foreground);
+  font-size: 10px;
+}
+
+@keyframes mobile-menu-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes mobile-menu-slide {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu-overlay,
+  .mobile-menu-drawer {
+    animation: none;
+  }
+}
+
 @media (min-width: 700px) {
   .page-container {  padding-inline: var(--spacing-fluid-4) ; }
    .topbar { padding-top: 30px; }

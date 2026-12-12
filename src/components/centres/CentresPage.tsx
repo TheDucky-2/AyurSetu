@@ -17,7 +17,7 @@ import {
 
 import type { Centre } from "@/types";
 import { CentreCard } from "@/components/centres/CentreCard";
-import { BottomNav } from "@/components/layout/BottomNav";
+import { BottomNav } from "@/features/navbar/components/BottomNav";
 import { Brand } from "../brand/Brand";
 import { Header } from "../layout/Header";
 

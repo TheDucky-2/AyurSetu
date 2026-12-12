@@ -58,3 +58,5 @@ Thumbs.db
 *.log
 *.bak
 *.tmp
+
+/src/generated/prisma
