@@ -17,9 +17,9 @@ import {
 
 import type { Centre } from "@/types";
 import { CentreCard } from "@/components/centres/CentreCard";
-import { BottomNav } from "@/features/navbar/components/BottomNav";
+import { BottomNavbar } from "@/features/navbar";
 import { Brand } from "../brand/Brand";
-import { Header } from "../layout/Header";
+import { Header } from "@/features/header";
 
 type CentresPageProps = {
   centres: Centre[];
@@ -396,7 +396,7 @@ export function CentresPage({ centres }: CentresPageProps) {
 
       </div>
 
-        <BottomNav/>
+        <BottomNavbar/>
     </main>
   );
 }
